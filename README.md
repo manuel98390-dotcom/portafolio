@@ -1,4 +1,4 @@
-# Manuel Erazo Valadez – Portfolio
+# Manuel Erazo Valadez – Portafolio
 
 Perfil orientado a construcción de soluciones end-to-end en Data Science, Machine Learning y automatización con enfoque práctico y validación cuantitativa.
 
